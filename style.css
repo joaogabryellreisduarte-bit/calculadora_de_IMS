@@ -1,0 +1,34 @@
+body {
+    font-family: Arial, sans-serif;
+    padding: 25px;
+    background-color: rgb(96, 70, 70);
+}
+.card {
+    max-width: 420px;
+    padding: 18px;
+    border: 4px solid #021011;
+    border-radius: 20px;
+    margin: 0 auto;
+    background-color: rgb(89, 166, 228);
+}
+
+input{
+    width: 95%;
+    padding: 10px;
+    margin: 8px;
+    
+}
+button {
+    width: 95%;
+    padding: 10px;
+    margin: 8px auto;
+    display: block;
+    
+}
+
+
+.saida {
+    margin-top: 12px;
+    font-weight: 600
+    
+}

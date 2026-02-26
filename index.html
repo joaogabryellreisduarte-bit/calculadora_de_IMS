@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mini app - media</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="card">
+        <h1>Cálculo de IMC</h1>
+
+        <input type="number" id="peso" placeholder="Peso em kg">
+        <input type="number" id="altura" placeholder="Altura em metros">
+
+        <button onclick="calcularIMC()">Calcular</button>
+
+        <p id="saida" class="saida">Preencha os dados e clique em Calcular</p>
+        <p id="resultado"></p>
+    </main>
+    
+    <script src="app.js"></script>
+</body>
+</html>
